@@ -1,4 +1,5 @@
 class Podfetch < Formula
+  include Language::Python::Virtualenv
   desc "CLI tool to download and archive podcast episodes from RSS feeds"
   homepage "https://github.com/Kallbrig/podfetch"
   url "https://github.com/Kallbrig/podfetch/archive/refs/tags/v0.0.1.tar.gz"
